@@ -1,0 +1,85 @@
+=== DAILY PERFORMANCE REPORT ===
+Generated on: 17-Dec-2026 12:22:51
+Total Signals Logs Processed: 75
+
+Tier 1 (High Volatility Moves >= 5%): 75 signals
+Tier 2 (Moderate Volatility 2%-5%): 0 signals
+Tier 3 (Low Volatility < 2%): 0 signals
+
+= STRATEGY LOG DETAILS =
+          Timestamp        Ticker           Strategy  Live_Price  Move_Pct
+2026-12-17 12:21:32        ITC.NS V20_Range_Breakout      304.40     22.50
+2026-12-17 12:21:32        ACC.NS V20_Range_Breakout     1110.00     22.50
+2026-12-17 12:21:32 BLUESTARCO.NS V20_Range_Breakout     1754.40     21.47
+2026-12-17 12:21:32   RELIANCE.NS V20_Range_Breakout     1244.00     22.50
+2026-12-17 12:21:32         LT.NS V20_Range_Breakout     4290.00     22.50
+2026-12-17 12:21:32 KAJARIACER.NS V20_Range_Breakout     1117.80     24.59
+2026-12-17 12:21:32      GLAXO.NS V20_Range_Breakout     2817.60     39.48
+2026-12-17 12:21:32 LALPATHLAB.NS V20_Range_Breakout     2013.90     22.50
+2026-12-17 12:21:32     MARICO.NS V20_Range_Breakout      957.35     22.50
+2026-12-17 12:21:32        TCS.NS V20_Range_Breakout     2495.00     22.50
+2026-12-17 12:21:32     RADICO.NS V20_Range_Breakout     4422.40     24.17
+2026-12-17 12:21:32        MCX.NS V20_Range_Breakout     4053.00     31.38
+2026-12-17 12:21:32  EICHERMOT.NS V20_Range_Breakout     8356.00     22.50
+2026-12-17 12:21:32      TITAN.NS V20_Range_Breakout     4694.60     22.50
+2026-12-17 12:21:32   UNITDSPR.NS V20_Range_Breakout     1405.10     22.50
+2026-12-17 12:21:32    HAVELLS.NS V20_Range_Breakout     1080.00     20.46
+2026-12-17 12:21:32       ERIS.NS V20_Range_Breakout     1287.30     27.33
+2026-12-17 12:21:32     PFIZER.NS V20_Range_Breakout     3746.40     32.97
+2026-12-17 12:21:32    HYUNDAI.NS V20_Range_Breakout     1900.00     22.50
+2026-12-17 12:21:32  NAM-INDIA.NS V20_Range_Breakout     1008.40     22.50
+2026-12-17 12:21:32       PGHH.NS V20_Range_Breakout     6855.50     22.50
+2026-12-17 12:21:32   BOSCHLTD.NS V20_Range_Breakout    57950.00     29.36
+2026-12-17 12:21:32 HINDUNILVR.NS V20_Range_Breakout     2167.00     22.50
+2026-12-17 12:21:32   INDHOTEL.NS V20_Range_Breakout      892.30     22.50
+2026-12-17 12:21:32     RELAXO.NS V20_Range_Breakout      254.40     20.97
+2026-12-17 12:21:32   ANGELONE.NS V20_Range_Breakout      398.60     20.18
+2026-12-17 12:21:32  KOTAKBANK.NS V20_Range_Breakout      518.90     22.50
+2026-12-17 12:21:32   ASTRAZEN.NS V20_Range_Breakout     6144.50     28.30
+2026-12-17 12:21:32 ABBOTINDIA.NS V20_Range_Breakout    26790.00     22.50
+2026-12-17 12:21:32        AWL.NS V20_Range_Breakout      159.31     22.50
+2026-12-17 12:21:32 ULTRACEMCO.NS V20_Range_Breakout    12050.00     22.50
+2026-12-17 12:21:32       INFY.NS V20_Range_Breakout     1095.20     22.50
+2026-12-17 12:21:32     HONAUT.NS V20_Range_Breakout    28260.00     28.07
+2026-12-17 12:21:32  TEAMLEASE.NS V20_Range_Breakout      978.60     21.84
+2026-12-17 12:21:32        BSE.NS V20_Range_Breakout     3953.00     22.04
+2026-12-17 12:21:32      DIXON.NS V20_Range_Breakout    12680.00     31.93
+2026-12-17 12:21:32        UBL.NS V20_Range_Breakout     1290.60     22.50
+2026-12-17 12:21:32    HCLTECH.NS V20_Range_Breakout     1433.50     22.50
+2026-12-17 12:21:32     MARUTI.NS V20_Range_Breakout    13507.00     22.50
+2026-12-17 12:21:32  BATAINDIA.NS V20_Range_Breakout      602.75     22.50
+2026-12-17 12:21:32   HDFCLIFE.NS V20_Range_Breakout      604.00     22.50
+2026-12-17 12:21:32  ICICIBANK.NS V20_Range_Breakout     1659.50     22.50
+2026-12-17 12:21:32    HDFCAMC.NS V20_Range_Breakout     2701.00     22.50
+2026-12-17 12:21:32   GODREJCP.NS V20_Range_Breakout      895.90     22.50
+2026-12-17 12:21:32 BAJFINANCE.NS V20_Range_Breakout     1072.60     20.98
+2026-12-17 12:21:32 ICICIPRULI.NS V20_Range_Breakout      467.15     22.50
+2026-12-17 12:21:32        M&M.NS V20_Range_Breakout     3492.40     22.50
+2026-12-17 12:21:32      QUESS.NS V20_Range_Breakout      328.00     25.73
+2026-12-17 12:21:32    ICICIGI.NS V20_Range_Breakout     1644.30     22.50
+2026-12-17 12:21:32      DMART.NS V20_Range_Breakout     3519.90     23.81
+2026-12-17 12:21:32    PAGEIND.NS V20_Range_Breakout    30505.00     22.50
+2026-12-17 12:21:32  NESTLEIND.NS V20_Range_Breakout     1302.00     22.50
+2026-12-17 12:21:32 BAJAJ-AUTO.NS V20_Range_Breakout    10311.00     22.50
+2026-12-17 12:21:32      CIPLA.NS V20_Range_Breakout     1520.50     22.50
+2026-12-17 12:21:32       CAMS.NS V20_Range_Breakout      746.60     20.05
+2026-12-17 12:21:32 APOLLOHOSP.NS V20_Range_Breakout     9575.50     22.50
+2026-12-17 12:21:32     SANOFI.NS V20_Range_Breakout     3314.60     78.61
+2026-12-17 12:21:32    MEDANTA.NS V20_Range_Breakout     1533.50     24.75
+2026-12-17 12:21:32 ADANIPORTS.NS V20_Range_Breakout     1832.20     22.50
+2026-12-17 12:21:32        MRF.NS V20_Range_Breakout   130690.00     22.50
+2026-12-17 12:21:32     COLPAL.NS V20_Range_Breakout     1698.00     22.50
+2026-12-17 12:21:32       SBIN.NS V20_Range_Breakout     1082.80     22.50
+2026-12-17 12:21:32       CDSL.NS V20_Range_Breakout     1416.00     22.50
+2026-12-17 12:21:32      DABUR.NS V20_Range_Breakout      394.35     22.50
+2026-12-17 12:21:32   JSWINFRA.NS V20_Range_Breakout      330.05     22.50
+2026-12-17 12:21:32 BAJAJFINSV.NS V20_Range_Breakout     1855.00     22.50
+2026-12-17 12:21:32   HDFCBANK.NS V20_Range_Breakout      877.50     22.50
+2026-12-17 12:21:32     FORTIS.NS V20_Range_Breakout      894.70     22.50
+2026-12-17 12:21:32   GILLETTE.NS V20_Range_Breakout     7513.50     21.07
+2026-12-17 12:21:32 ASIANPAINT.NS V20_Range_Breakout     2559.40     22.50
+2026-12-17 12:21:32   AXISBANK.NS V20_Range_Breakout     1429.70     22.50
+2026-12-17 12:21:32 PIDILITIND.NS V20_Range_Breakout     1600.70     22.50
+2026-12-17 12:21:32        VBL.NS V20_Range_Breakout      433.00     20.36
+2026-12-17 12:21:32     JIOFIN.NS V20_Range_Breakout      211.20     27.62
+2026-12-17 12:21:32     VOLTAS.NS V20_Range_Breakout     1211.30     23.93
